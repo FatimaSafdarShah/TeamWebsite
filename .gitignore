@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Secrets
+.env
+*.pfx
+appsettings.Development.json
