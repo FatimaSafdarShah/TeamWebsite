@@ -6,8 +6,8 @@ SPM Assignment 3, BSSE 7th Semester, Riphah International University, Sahiwal Ca
 
 | Name | Roll / CMS ID | GitHub username | Member | Branches |
 |------|---------------|-----------------|--------|----------|
-| Fatima Safdar | apna roll number | FatimaSafdarShah | 1 (Lead) | feature/navbar, feature/styling, feature/title-1, docs/readme |
-| Member 2 ka naam | uska roll number | ArfaNadeemMalik-12 | 2 | feature/about-section, feature/team-section, feature/title-2 |
+| Fatima Safdar | F23-BSSE-0025 | FatimaSafdarShah | 1 (Lead) | feature/navbar, feature/styling, feature/title-1, docs/readme |
+| Arfa Nadeem Malik | F23-BSSE-0032 | ArfaNadeemMalik-12 | 2 | feature/about-section, feature/team-section, feature/title-2 |
 
 ## About the project
 
